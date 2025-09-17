@@ -1,0 +1,384 @@
+* {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navigation {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #ffffff;
+    height: 80px;
+}
+
+.navigation-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.navigation-center img {
+    width: 100px;
+    height: 100px;
+    object-fit: contain;
+    padding-right: 50px;
+}
+
+.navigation li {
+    list-style-type: none;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #3F4773;
+}
+
+
+.collapse.navbar-collapse {
+    flex: 0 1 auto;
+}
+
+.navbar-nav {
+    display: flex;
+    gap: 100px;
+
+}
+
+.nav-link {
+    font-size: 1rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+}
+
+.banner {
+    margin-top: 80px;
+
+}
+
+.banner img {
+    width: 100%;
+    height: 500px;
+}
+
+.texto-h1 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.texto-h1 h1 {
+    font-size: 2.5rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 600;
+    height: 70px;
+    margin-top: 15px;
+}
+
+.banner-2 {
+    position: relative;
+}
+
+.banner-2 img {
+    display: block;
+    width: 100%;
+    height: 400px;
+}
+
+.texto8anos {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 35%;
+    height: 180px;
+    color: #fff;
+    padding: 100px;
+    margin-left: 80px;
+}
+
+.texto8anos h2 {
+    font-size: 2rem;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-bottom: 20px;
+    margin-left: 30px;
+}
+
+.texto8anos p {
+    font-size: 1.3rem;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: 300;
+    line-height: 1.7;
+    margin-left: 30px;
+
+}
+
+.thumbnail {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    z-index: 2;
+    width: 45%;
+    margin-top: 15px;
+}
+
+.whatsapp-button {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1000;
+    background-color: #25D366;
+    color: white;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 2px 2px 8px rgba(0, 0, 0, 0.2);
+    text-decoration: none;
+    margin-right: 40px;
+    margin-bottom: 10px;
+}
+
+.whatsapp-button img {
+    font-size: 30px;
+    height: 70px;
+    width: 70px;
+}
+
+.Consultoria {
+    display: flex;
+    align-items: center;
+    height: 500px;
+}
+
+.Consultoria-texto {
+    width: 50%;
+    height: 420px;
+    padding-left: 200px;
+    padding-top: 80px;
+}
+
+.Consultoria-texto h1 {
+    font-size: 900;
+    margin-bottom: 40px;
+}
+
+.Consultoria-texto p {
+    font-size: 1.2rem;
+    line-height: 40px;
+    font-weight: bold;
+}
+
+.consultoria-img {
+    width: 50%;
+    height: 500px;
+    margin-top: 0px;
+}
+
+
+
+html,body {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+
+.secao4 {
+    background-image: url('./MIDIA TEAJUDO/fundo\ servissos\ hehe.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    padding: 40px 0;
+}
+
+.secao4 h1 {
+    display: flex;
+    justify-content: center;
+    font-size: 3rem;
+    color: #ffe167;
+    padding-top: 80px;
+}
+
+.secao4-div {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 10px;
+    text-align: center;
+    background-repeat: no-repeat;
+    padding: 40px 0;
+
+}
+
+.secao4-div-card {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 256px;
+    height: 400px;
+    margin: 30px;
+    padding: 30px 20px 20px 20px;
+    box-shadow: 2px 2px 16px 0px rgba(0, 0, 0, 0.1);
+    border-radius: 51px;
+    background-color: white;
+    transition: all 0.5s ease;
+}
+
+.secao4-div-card:hover {
+    transform: scale(1.05);
+    z-index: 1;
+}
+
+.secao4-div-card img {
+    width: 100%;
+    max-width: 220px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 25px;
+    display: block;
+    margin: 0 auto;
+}
+
+.secao4-div-card p {
+    margin: 20px;
+    line-height: 50px;
+}
+
+.secao4-div-card button {
+    border-radius: 15px;
+    width: 150px;
+    height: 38px;
+    border-style: none;
+    margin-top: 0px;
+}
+
+.secao4-div-card button:hover {
+    background-color: #e5cd6c;
+    transition: all 0.5s ease;
+    color: #ffffff;
+}
+
+.box {
+    padding-left: 100px;
+}
+
+.perguntas-frequentes h1 {
+    padding-left: 100px;
+    margin-bottom: 50px;
+    color: #3F4773;
+}
+
+.box-perguntas {
+    width: 50%;
+    height: 80px;
+    margin-bottom: 50px;
+    margin-left: 100px;
+    border-radius: 15px;
+    border-left: 15px solid #B3BDF2;
+    background-color: #F6F6F6;
+    display: flex;
+    flex-direction: column;
+}
+
+.box-perguntas p {
+    margin-left: 5px;
+    font-size: 1.3rem;
+}
+
+.resposta {
+    display: none;
+    margin-top: 12px;
+    margin-left: 20px;
+    width: 650px;
+}
+
+.resposta p {
+    margin-right: 20px;
+    font-size: 1.1rem;
+    line-height: 32px;
+    color: #3F4773;
+}
+
+.pergunta-row {
+    display: flex;
+    margin-top: 25px;
+    width: 100%;
+    justify-content: space-between;
+
+}
+
+.pergunta-row p {
+    margin-left: 20px;
+    font-size: 1.2rem;
+    margin-bottom: 0;
+    color: #3F4773;
+
+}
+
+.pergunta-row button {
+    background: none;
+    border: none;
+    background-color: #B3BDF2;
+    color: #ffffff;
+    margin-right: 20px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+}
+
+.footer {
+    position: relative;
+    height: 450px;
+    width: 100%;
+    background-color: #515288;
+    padding-top: 40px;
+}
+
+.links {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  color: #ffffff;
+}
+
+.links > div {
+  display: flex;
+  flex-direction: column;
+  min-width: 200px;
+  gap: 10px;
+}
+
+.links h2 {
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+}
+
+.links nav a {
+    display: block;
+    margin-top: 10px;
+    text-decoration: none;
+    transition: filter 0.2s;
+    color: #ffffff;
+}
+
+.links nav a:hover {
+    filter: brightness(2.0);
+}
+
+.links nav a i {
+    margin-right: 8px;
+}
+
+.logo-footer {
+  margin-top: 150px;
+  max-width: 230px;   
+  height: auto;
+}
+
