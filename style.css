@@ -183,7 +183,8 @@
 
 
 
-html,body {
+html,
+body {
     height: 100%;
     margin: 0;
     padding: 0;
@@ -342,17 +343,17 @@ html,body {
 }
 
 .links {
-  display: flex;
-  justify-content: space-around;
-  flex-wrap: wrap;
-  color: #ffffff;
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    color: #ffffff;
 }
 
-.links > div {
-  display: flex;
-  flex-direction: column;
-  min-width: 200px;
-  gap: 10px;
+.links>div {
+    display: flex;
+    flex-direction: column;
+    min-width: 200px;
+    gap: 10px;
 }
 
 .links h2 {
@@ -377,8 +378,154 @@ html,body {
 }
 
 .logo-footer {
-  margin-top: 150px;
-  max-width: 230px;   
-  height: auto;
+    margin-top: 150px;
+    max-width: 230px;
+    height: auto;
 }
 
+@media screen and (max-width: 768px) {
+
+    .navigation {
+        width: 200vw;
+        margin-left: 0;
+        justify-content: space-between;
+        padding: 0 100px;
+    }
+
+    .navigation-center img {
+        width: 70px;
+        height: auto;
+        padding-right: 10px;
+    }
+
+    .navbar-nav {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .banner img {
+        width: 150vw;
+        height: auto;
+    }
+
+    .texto-h1 {
+        width: 100%;
+        text-align: center;
+        margin: 20px auto;
+    }
+
+    .texto-h1 h1 {
+        font-size: 1.6rem;
+        margin: 0 10px;
+        justify-content: space-between;
+    }
+
+    .banner-2 img {
+        width: 150vw;
+        height: auto;
+    }
+
+    .texto8anos {
+        position: static;
+        width: 100%;
+        margin: 20px auto;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .texto8anos h2 {
+        font-size: 1.4rem;
+        margin: 10px 0;
+        background: none;
+    }
+
+    .texto8anos p {
+        font-size: 1rem;
+        line-height: 1.4;
+        margin: 0 auto;
+    }
+
+    .thumbnail {
+        position: static;
+        width: 100%;
+        margin: 20px auto;
+        display: flex;
+        justify-content: center;
+    }
+
+    .thumbnail iframe {
+        width: 90vw !important;
+        height: 50vw !important;
+        max-width: 560px;
+    }
+
+    .Consultoria {
+        flex-direction: column;
+        height: auto;
+        padding: 20px;
+        text-align: center;
+    }
+
+    .Consultoria-texto {
+        width: 100%;
+        padding: 20px;
+    }
+
+    .consultoria-img {
+        width: 60%;
+        margin: 20px auto 0;
+    }
+
+    .secao4 h1 {
+        font-size: 2rem;
+        padding-top: 40px;
+    }
+
+    .secao4-div {
+        flex-direction: column;
+        align-items: center;
+        padding: 20px 0;
+    }
+
+    .secao4-div-card {
+        width: 90%;
+        height: auto;
+        margin: 15px 0;
+        padding: 20px;
+    }
+
+    .perguntas-frequentes {
+        padding: 0 20px;
+    }
+
+    .box-perguntas {
+        width: 100%;
+        margin-left: 0;
+    }
+
+    .resposta {
+        width: 100%;
+        margin: 10px 0;
+    }
+
+    .footer {
+        height: auto;
+        padding: 20px;
+    }
+
+    .links {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+
+    .logo-footer {
+        margin-top: 20px;
+        max-width: 150px;
+    }
+
+    .footer {
+        width: 150vw;
+    }
+
+}
